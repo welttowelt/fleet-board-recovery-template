@@ -1,0 +1,10 @@
+layout {
+    pane split_direction="vertical" {
+        pane name="recovery-coordinator" command="/bin/zsh" {
+            args "-lc" "exec ${RECOVERY_COORDINATOR_CMD:-bash}"
+        }
+        pane name="recovery-reviewer" command="/bin/zsh" {
+            args "-lc" "exec ${RECOVERY_REVIEWER_CMD:-bash}"
+        }
+    }
+}
